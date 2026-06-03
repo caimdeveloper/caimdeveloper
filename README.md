@@ -31,6 +31,7 @@
 | 📦 **[Cargo CRM](https://github.com/caimdeveloper/cargo-crm)** | Multi-branch cargo/logistics system — each branch runs independently; parcel tracking via web + Telegram bot | **In production since 2020** · 6+ cargo companies live, self-hosted by me |
 | 🚚 **[K2 Delivery](https://github.com/caimdeveloper/k2-delivery)** | Delivery platform — admin, couriers, partners, tracking & Telegram bots | PHP/MySQL · [k2delivery.kg](http://k2delivery.kg) |
 | 🌐 **[kyrgyzdev.kg](https://github.com/caimdeveloper/kyrgyzdev)** | Personal portfolio + registered SMS sender-ID service | Live · custom animated UI |
+| 🎨 **[Client Websites](https://github.com/caimdeveloper/client-websites)** | Early full-cycle client sites — logo, Figma, site, admin, hosting | 2021–2022 · baek.kg live + others |
 
 > 🔒 Most production code lives in private / client repositories under NDA. The repos above are public **showcases** — architecture, decisions and results, with links to the live products.
 
