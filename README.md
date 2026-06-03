@@ -15,7 +15,7 @@
 
 ### 👋 About me
 
-**4+ years of commercial development.** I design, build, deploy and **own** products end-to-end — PostgreSQL schemas, real-time Node.js backends, Flutter apps live on the stores — all running on my own Linux infrastructure. I'm comfortable taking a system from idea to production by myself: architecture, real-time, billing logic, GPS, DevOps and store releases.
+**5+ years of commercial development (since 2020).** I design, build, deploy and **own** products end-to-end — PostgreSQL schemas, real-time Node.js backends, Flutter apps live on the stores — all running on my own Linux infrastructure. I'm comfortable taking a system from idea to production by myself: branding & Figma design, architecture, real-time, billing logic, GPS, DevOps and store releases. Some systems I built in 2020–2022 are **still in production today**, hosted on my own server.
 
 📍 Bishkek, Kyrgyzstan &nbsp;·&nbsp; 🗣️ Kyrgyz (native), Russian (fluent), English (improving)
 
@@ -28,6 +28,8 @@
 | 🚕 **[K2 Taxi](https://github.com/caimdeveloper/k2-taxi)** | Live ride-hailing platform — backend + admin/manager panels + 2 mobile apps, built solo | **199 drivers · 18 000+ orders · 14 700+ completed trips · 27 days uptime**<br/>236 REST endpoints · 424 real-time events |
 | 🎓 **[Ala-Too Student App](https://github.com/caimdeveloper/alatoo-student-app)** | University app migrated from demo to a real VPN-only API | **11 production releases in 19 days** · JWT auth, schedule, grades, finance, ID card |
 | 📄 **[DocFind](https://github.com/caimdeveloper/docfind-ocr)** | Global lost-document finder with OCR + WhatsApp verification | **OCR optimized 180s → ~1s** · FastAPI + PaddleOCR |
+| 📦 **[Cargo CRM](https://github.com/caimdeveloper/cargo-crm)** | Multi-branch cargo/logistics system — each branch runs independently; parcel tracking via web + Telegram bot | **In production since 2020** · 6+ cargo companies live, self-hosted by me |
+| 🚚 **[K2 Delivery](https://github.com/caimdeveloper/k2-delivery)** | Delivery platform — admin, couriers, partners, tracking & Telegram bots | PHP/MySQL · [k2delivery.kg](http://k2delivery.kg) |
 | 🌐 **[kyrgyzdev.kg](https://github.com/caimdeveloper/kyrgyzdev)** | Personal portfolio + registered SMS sender-ID service | Live · custom animated UI |
 
 > 🔒 Most production code lives in private / client repositories under NDA. The repos above are public **showcases** — architecture, decisions and results, with links to the live products.
@@ -75,7 +77,8 @@
 
 ### 💼 Experience
 
-- **Founder & Lead Engineer — Caim** (Freelance) · 2022 – Present
+- **Founder & Lead Engineer — Caim** (Freelance) · 2020 – Present
+  <br/>_Full client delivery: logo & Figma design → website → admin panel → domain/hosting setup. Clients: baek.kg, nusukan.kg, orozbekov.kg, and others (2021–2022)._
 - **Digital Transformation Architect** — state school digitalization (ranked #1 in region) · 2023 – 2026
 - **Frontend Developer (Remote)** — KG Connect Limited / KeyGroup, Hong Kong · 2022 – 2025 _(recommendation letter available)_
 
