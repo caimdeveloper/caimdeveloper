@@ -76,12 +76,38 @@
 
 ---
 
-### 💼 Experience
+### 💼 Experience & Case Studies
 
-- **Founder & Lead Engineer — Caim** (Freelance) · 2020 – Present
-  <br/>_Full client delivery: logo & Figma design → website → admin panel → domain/hosting setup. Clients: baek.kg, nusukan.kg, orozbekov.kg, and others (2021–2022)._
-- **Digital Transformation Architect** — state school digitalization (ranked #1 in region) · 2023 – 2026
-- **Frontend Developer (Remote)** — KG Connect Limited / KeyGroup, Hong Kong · 2022 – 2025 _(recommendation letter available)_
+**🧑‍💻 Founder & Lead Engineer — Caim** · Freelance · **2020 – Present**
+<br/>Full client delivery, solo: **branding & Figma design → website → admin panel → domain & hosting**. Clients include baek.kg, nusukan.kg, orozbekov.kg (2021–2022), plus the cargo & delivery systems above — some still in production today.
+
+<details>
+<summary>🏫 <b>Digital Transformation Architect</b> — State School (Government / Education) · 2023–2026</summary>
+
+- **Custom ERP** — built the official website and a deeply customized admin panel from scratch to run all school processes.
+- **Data migration** — audited and migrated all teacher / student / citizen records into the state information system → the school earned official **"Digital School"** status.
+- **Physical & network infrastructure** — designed and deployed CCTV, site-wide Wi-Fi and IT documentation to security standards.
+- **Mentorship** — trained the entire teaching staff and students; students placed in district / regional olympiads.
+- **Result:** school ranked **#1 in the region**, awarded state grants.
+</details>
+
+<details>
+<summary>🌍 <b>Frontend Developer (Remote)</b> — KG Connect Limited / KeyGroup, Hong Kong · 2022–2025 (33 months)</summary>
+
+Built complex UI/UX for global markets within an international holding; Agile / Scrum. **Official recommendation letter available.**
+</details>
+
+<details>
+<summary>🏛️ <b>Database Administrator & Backend Developer</b> — Halal Industry (Government) · 2021</summary>
+
+Managed critical **MySQL / MS SQL** databases; built server-side logic and ensured data integrity for a high-security domain.
+</details>
+
+<details>
+<summary>🎓 <b>Mentor / Coach</b> — Salymbekov University (Jarat.co), LL Academy, Language Academy · 2021</summary>
+
+Trained **100+ developers**; authored a fast-track JavaScript & React methodology taking students from theory to real projects quickly.
+</details>
 
 ---
 
